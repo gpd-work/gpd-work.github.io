@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start a project | GreatPraise Designs</title>
+<meta name="description" content="GreatPraise Designs creates flyers, logos, animations, videos and websites, and teaches AI design skills. We Edit, You Shine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">Home</a><a href="services.html">Services and prices</a><a href="order.html" aria-current="page">Start a project</a><a href="training.html">Training</a><a href="index.html#contact">Contact</a></nav>
+<section id="order">
+<h2>Start a project</h2>
+<form id="f">
+<label>Your name<input id="name" required></label>
+<label>Phone number<input id="phone" type="tel" required></label>
+<label>Type what you want<input id="service" list="list" required autocomplete="off" placeholder="For example: flyer"></label><datalist id="list"><option value="Flags, banners and flyers" data-price="2200" data-max="0"></option><option value="Graphic design (posters, social media art)" data-price="2200" data-max="0"></option><option value="Website design with AI" data-price="2200" data-max="0"></option><option value="Brand identity (logo, colours, style guide)" data-price="2200" data-max="0"></option><option value="Social media content package" data-price="2200" data-max="0"></option><option value="AI videos" data-price="4000" data-max="4500"></option><option value="Jingles" data-price="4000" data-max="4500"></option><option value="Advert and promotional videos" data-price="4000" data-max="4500"></option><option value="Video editing (all types)" data-price="4000" data-max="4500"></option><option value="Whiteboard animation" data-price="4000" data-max="4500"></option><option value="3D video animation" data-price="4000" data-max="4500"></option><option value="Logo animation and motion graphics" data-price="4000" data-max="4500"></option><option value="Product mockups and packaging design" data-price="4000" data-max="4500"></option><option value="Google package (all three)" data-price="3000" data-max="0"></option><option value="Text to document" data-price="1200" data-max="0"></option><option value="AI tools and prompts" data-price="1200" data-max="0"></option></datalist>
+<label>How many?<input id="qty" type="number" min="1" value="1" required></label>
+<label>Date you want it<input id="date" type="date" required></label>
+<label>Describe your project<textarea id="details" rows="4" required></textarea></label>
+<output id="price" aria-live="polite"></output>
+<button>Send order on WhatsApp</button>
+</form>
+</section>
+<a class="button float" href="https://wa.me/2347016455624">💬 WhatsApp</a>
+<footer>&copy; 2026 GreatPraise Designs</footer>
+<script src="script.js"></script>
+</body>
+</html>
